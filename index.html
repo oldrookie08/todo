@@ -9,6 +9,11 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="ToDo" />
     <meta name="mobile-web-app-capable" content="yes" />
+    <!-- PCブラウザのタブ・Android用 -->
+    <link rel="icon" type="image/png" href="todo.png">
+    <!-- iPhone / iPadのホーム画面用 -->
+    <link rel="apple-touch-icon" href="todo.png">
+    <link rel="manifest" href="manifest.json">
     <title>ToDo</title>
     <style>
       * {
@@ -23,7 +28,7 @@
       }
       iframe {
         width: 100%;
-        height: calc(100% + 40px);
+        height: calc(100% + 0px);
         margin-top: 0px;
         border: none;
       }
